@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://orcid.org/0000-0002-5019-3758"><img src="https://img.shields.io/badge/ORCID-0000--0002--5019--3758-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
   <a href="https://www.researchgate.net/profile/Shunya-Hayashida"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate profile" /></a>
+  <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132"><img src="https://img.shields.io/badge/SSRN-Author_Page-154881?style=flat-square" alt="SSRN author page" /></a>
   <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch"><img src="https://img.shields.io/badge/Zenodo-Research_Records-1682D4?style=flat-square&logo=zenodo&logoColor=white" alt="Zenodo research records" /></a>
   <a href="https://github.com/SHayashida?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-Research_Artifacts-181717?style=flat-square&logo=github" alt="Open-source research artifacts" /></a>
 </p>
@@ -71,9 +72,9 @@ I build theory, software, proof artifacts, and governance architectures around t
   Demonstrates that clause-equivalent encodings can support different repair explanations, making the representation contract part of the reportable claim. [Preprint](https://www.researchgate.net/publication/403714302_Repair_Explanations_Are_Not_Canonical_under_Clause-Equivalent_Encodings_Evidence_from_the_Sen24_Base_Case)
 
 - **Making the Host Rule Explicit in Monty Hall-Type Problems: A Pedagogical Note** (2026)<br>
-  Models the host protocol explicitly to distinguish probabilistic problems that share a verbal surface form but imply different posteriors. [Preprint](https://www.researchgate.net/publication/403598525_Making_the_Host_Rule_Explicit_in_Monty_Hall-Type_Problems_A_Pedagogical_Note)
+  Models the host protocol explicitly to distinguish probabilistic problems that share a verbal surface form but imply different posteriors. [SSRN](https://doi.org/10.2139/ssrn.6463484)
 
-Complete publication records: [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida) / [ORCID](https://orcid.org/0000-0002-5019-3758) / [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch)
+Complete publication records: [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida) / [ORCID](https://orcid.org/0000-0002-5019-3758) / [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132) / [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch)
 
 ## How I Work
 
@@ -96,7 +97,7 @@ I am interested in collaborations and research roles at the intersection of:
 - agentic AI safety, authority control, and governance infrastructure
 - high-assurance research engineering
 
-For research context and publication identity, see [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida), [ORCID](https://orcid.org/0000-0002-5019-3758), and [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch). For implementation details, start with the repositories above.
+For research context and publication identity, see [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida), [ORCID](https://orcid.org/0000-0002-5019-3758), [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132), and [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch). For implementation details, start with the repositories above.
 
 <p align="center">
   <sub>Research should not only produce answers. It should make clear what permits those answers to be trusted.</sub>
