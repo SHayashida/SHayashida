@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Shunya Hayashida - Auditable AI Systems, Formal Verification, and AI Governance" width="100%" />
+  <img src="assets/header.svg" alt="Shunya Hayashida - Independent Researcher in AI Governance and Computational Social Choice" width="100%" />
 </p>
 
 <p align="center">
@@ -10,23 +10,37 @@
   <a href="https://github.com/SHayashida?tab=repositories"><img src="https://img.shields.io/badge/Open_Source-Research_Artifacts-181717?style=flat-square&logo=github" alt="Open-source research artifacts" /></a>
 </p>
 
-## Research Thesis
+## Research Focus
 
-I study how consequential claims about AI and collective decision systems can be made **inspectable, replayable, and bounded by evidence**.
+I am an independent researcher studying **abstraction contracts for AI-assisted social decision-making**: how collective decision procedures can remain inspectable, contestable, and auditable when AI systems participate in institutional reasoning.
 
-My work connects formal verification, computational social choice, research infrastructure, and AI governance. The unifying question is:
+My work connects computational social choice, formal verification, auditable research systems, and AI governance. The unifying question is:
 
-> What must be made explicit so that a claim, a repair, or an AI system can be responsibly reviewed?
+> What must remain explicit when a complex social decision is converted into data, a model, a report, or an automated action?
 
-I build theory, software, proof artifacts, and governance architectures around that question.
+I use **abstraction contract** to describe the missing layer between a simplified representation and a reportable conclusion: what was preserved, what was omitted, how observations were produced, which value judgments entered the process, what evidence supports the result, and where the conclusion stops.
+
+## Why This Matters
+
+AI systems increasingly help rank options, allocate attention and resources, propose institutional rules, summarize evidence, and act under delegated authority. In these settings, a technically valid output can still support an invalid social claim.
+
+The failure often occurs outside the model itself:
+
+- two systems can produce the same abstract report while implying different real-world conclusions;
+- logically equivalent encodings can produce different explanations of what should be repaired;
+- an apparently neutral repair can conceal a choice about rights, welfare, representation, or admissible evidence;
+- a model with acceptable technical properties can become high-risk when connected to tools, data, or re-delegation pathways.
+
+**So what?** Governance cannot stop at model cards, principles, or output explanations. Decision systems need explicit contracts connecting representations to claims, claims to evidence, and delegated authority to reviewable controls. My research develops the formal arguments and public artifacts needed to make those connections inspectable.
 
 ## Research Program
 
 | | Research direction | Core question |
 |---|---|---|
-| **01** | **Auditable impossibility and representation-sensitive repair** | When do formal impossibility and repair claims survive changes in representation? |
-| **02** | **Abstraction contracts and reportable AI claims** | What evidence and assumptions must travel with a research or evaluation claim? |
-| **03** | **Agentic AI governance and enterprise auditability** | How should authority, delegation, observation, and assurance be designed for AI systems that act? |
+| **01** | **Computational social choice foundations** | What structural limits arise when individual rights, preferences, and collective decisions must coexist? |
+| **02** | **Abstraction contracts and repair** | Which conclusions survive changes in representation, and where do hidden value judgments enter an explanation or repair? |
+| **03** | **Auditable AI-assisted research** | What must be recorded so that AI-supported claims can be inspected, replayed, and challenged? |
+| **04** | **Authority-based AI governance** | How should execution authority, system connections, re-delegation, evidence, and assurance limits be governed? |
 
 ## Selected Work
 
@@ -50,12 +64,22 @@ I build theory, software, proof artifacts, and governance architectures around t
       <p><code>AI governance</code> <code>controls</code> <code>assurance</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/SHayashida/Amanogawa">Amanogawa</a></h3>
-      <p>An open-source scientific workflow for extracting quantitative, research-oriented measurements from smartphone Milky Way images.</p>
-      <p><code>Python</code> <code>scientific computing</code> <code>open science</code></p>
+      <h3><a href="https://github.com/SHayashida/AI-Auditability-Architect">AI Auditability Architect</a></h3>
+      <p>A research and implementation workspace for turning governance claims into testable controls, evidence packs, implementation profiles, and explicit assurance boundaries.</p>
+      <p><code>evidence architecture</code> <code>governance</code> <code>auditability</code></p>
     </td>
   </tr>
 </table>
+
+## From Projects to Contribution
+
+| Project | What it investigates | Why it matters beyond the project |
+|---|---|---|
+| **Sen base case** | Kernel-checked impossibility, witness boundaries, and representation-sensitive repair | Formal verification can establish a theorem without making every explanation or policy repair canonical. |
+| **Abstraction contracts** | Whether a report determines the underlying exploitability or decision claim | Evaluation results need a declared mapping from the abstraction back to the system being judged. |
+| **TruthWeave** | Claim-source bindings, admissibility rules, reviewer packets, and executable verification | AI-assisted research needs an audit spine, not only fluent text or a reproducible environment. |
+| **AI Auditability Architect** | Controls, evidence hierarchies, observability profiles, and assurance ceilings | Governance claims become useful only when a reviewer can identify what to test and what remains unknown. |
+| **Authority-based governance** | Delegated execution, connected systems, re-delegation, and impact scope | Agentic risk depends on what a system is permitted and able to do, not only on the model in isolation. |
 
 ## Selected Research
 
@@ -76,26 +100,31 @@ I build theory, software, proof artifacts, and governance architectures around t
 
 Complete publication records: [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida) / [ORCID](https://orcid.org/0000-0002-5019-3758) / [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132) / [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch)
 
-## How I Work
+## Research Method
 
 ```text
-claim
-  -> assumptions and admissible evidence
-  -> executable or inspectable artifact
-  -> explicit review boundary
-  -> reportable conclusion
+social or governance question
+  -> explicit representation and abstraction contract
+  -> formal, computational, or evidence-bearing artifact
+  -> adversarial review and reproducible checks
+  -> bounded conclusion with disclosed limits
 ```
 
-I prefer research artifacts that expose their own limits: proof boundaries, provenance records, reproducible commands, negative cases, and assurance ceilings. In engineering terms, I work mainly with **Python, Lean 4, SAT-based verification, structured research pipelines, CI, and evidence-centered system design**.
+I use AI-assisted development extensively to turn research specifications into code, formalizations, tests, and documentation. AI assistance is part of the method, not evidence that a result is correct.
+
+My responsibility is to formulate the question, define the contract, choose admissible evidence, design independent checks, inspect failure cases, and state the boundary of the claim. The resulting artifacts use **Python, Lean 4, SAT/LRAT verification, structured research pipelines, schemas, CI, and provenance records** where they improve inspectability.
+
+I prefer artifacts that expose their own limits: proof boundaries, negative cases, source requirements, reproducible commands, observability constraints, and assurance ceilings.
 
 ## Collaboration
 
-I am interested in collaborations and research roles at the intersection of:
+I am interested in focused research collaborations and advisory work at the intersection of:
 
-- formal methods for AI and collective decision systems
+- AI-assisted collective and institutional decision-making
+- computational social choice and representation-sensitive repair
 - evaluations, provenance, and evidence-carrying research
-- agentic AI safety, authority control, and governance infrastructure
-- high-assurance research engineering
+- agentic AI authority, oversight, and auditability architecture
+- translation of formal results into technical notes and governance design
 
 For research context and publication identity, see [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida), [ORCID](https://orcid.org/0000-0002-5019-3758), [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132), and [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch). For implementation details, start with the repositories above.
 

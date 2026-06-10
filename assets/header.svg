@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">Shunya Hayashida</title>
-  <desc id="desc">Auditable AI systems, formal verification, and AI governance</desc>
+  <desc id="desc">Independent researcher in AI governance and computational social choice</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#08111f"/>
@@ -49,13 +49,13 @@
     Shunya Hayashida
   </text>
   <text x="77" y="194" fill="#bfdbfe" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="500">
-    Researcher / Research Engineer
+    Independent Researcher
   </text>
   <text x="77" y="244" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20">
-    Auditable AI Systems  |  Formal Verification  |  AI Governance
+    AI Governance  |  Computational Social Choice
   </text>
   <text x="77" y="291" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="1.1">
-    CLAIMS -> EVIDENCE -> VERIFICATION -> REPORTABLE CONCLUSIONS
+    ABSTRACTION -> DECISIONS -> EVIDENCE -> ACCOUNTABILITY
   </text>
 
   <rect x="74" y="316" width="1052" height="1" fill="#dbeafe" fill-opacity="0.13"/>
