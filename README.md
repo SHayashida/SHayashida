@@ -47,8 +47,8 @@ The failure often occurs outside the model itself:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/SHayashida/Sen-Lean4">SocialChoiceAtlas / Sen Base Case</a></h3>
-      <p>A kernel-checked base case for Sen's impossibility theorem, combining a pure Lean 4 proof with an independent SAT-to-LRAT certificate pipeline.</p>
+      <h3><a href="https://github.com/SHayashida/Sen-Lean4">Sen24 Research Program</a></h3>
+      <p>A staged research program moving from an auditable finite base case to representation-sensitive repair, family-scale transfer, positive theory, and governance synthesis.</p>
       <p><code>Lean 4</code> <code>SAT/LRAT</code> <code>computational social choice</code></p>
     </td>
     <td width="50%" valign="top">
@@ -71,6 +71,37 @@ The failure often occurs outside the model itself:
   </tr>
 </table>
 
+## Sen24 Research Program
+
+<p align="center">
+  <img src="assets/sen24-roadmap.svg" alt="Sen24 research roadmap from audited base case to governance synthesis" width="100%" />
+</p>
+
+Sen24 uses the fixed case of **2 voters and 4 alternatives** as a minimal audited laboratory. The program does not stop at proving an impossibility result. It asks what can be transferred, what changes when the representation changes, which repairs are genuinely invariant, and what an AI-assisted institution would need to report for its conclusions to remain reviewable.
+
+**Program status:** research is complete through **M2.1**. M1 is publicly available on jxiv; the M1.5 and M2 manuscripts have been submitted to SSRN but are not yet public. Their SSRN DOI links will be added after publication.
+
+| Milestone | Central question and contribution | Corresponding paper or artifact | Current state |
+|---|---|---|---|
+| **M1: Audited base case** | Can the SAT/UNSAT frontier be mapped with explicit semantic, encoding, proof, witness, and audit boundaries? Establishes the finite Sen24 laboratory and its audit contract. | [*Mapping the SAT/UNSAT Frontier of Sen's Liberal Paradox at n=2, m=4*](https://doi.org/10.51094/jxiv.3383) | Research complete; preprint published on jxiv |
+| **M1.5: Representation-sensitive repair** | Do equivalent encodings yield the same repair explanation? Shows that repair explanations need not be canonical even under clause-equivalent encodings. | *Repair Explanations Are Not Canonical under Clause-Equivalent Encodings* ([title and abstract record](https://www.researchgate.net/publication/403714302_Repair_Explanations_Are_Not_Canonical_under_Clause-Equivalent_Encodings_Evidence_from_the_Sen24_Base_Case)) | Research complete; submitted to SSRN, not yet public |
+| **M2: Proof-layer transfer** | What transfers from Sen24 to the finite family? Kernel-checks a semantic lift while proving a scope wall: the base-case CNF witness and audit contract do not automatically transfer. | *The Sen Liberal Paradox at Family Scale* ([title and abstract record](https://www.researchgate.net/publication/405985133_The_Sen_Liberal_Paradox_at_Family_Scale_A_Kernel-Checked_Proof-Layer_Lift_Its_WitnessAudit_Boundary_and_a_Transfer_Contract)) · [reproducibility snapshot](https://doi.org/10.5281/zenodo.20468650) | Research complete; submitted to SSRN, not yet public |
+| **M2.1: Dimensional sensitivity** | Where does the M1.5 non-canonicity witness survive? It persists when alternatives expand from `(2,4)` to `(2,5)`, while the strong clause-multiset-equivalence shield stops along the voter dimension at `(3,4)`. | [Two-sided M2.1 result note](https://github.com/SHayashida/Sen-Lean4/blob/main/docs/m2_1_status_summary.md) | Research complete; paper not yet public |
+| **M3: Positive theory** | Under which explicit grouped-invariance conditions can liberal-origin structure become representation-robust, and how does this connect to Arrow-type settings? | Working paper planned; title and claim boundary not yet frozen | Planned theorem and paper |
+| **M4: Governance synthesis** | Under which delegation and abstraction contracts is auditability preserved when AI systems participate in institutional decisions? Connects the formal program to AI governance. | Synthesis paper planned; title and claim boundary not yet frozen | Planned theorem and paper |
+
+The research arc is:
+
+```text
+audited finite base case
+  -> negative discovery: repair depends on representation
+  -> transfer map: what lifts and where the witness boundary stops
+  -> positive theory: conditions for representation-robust conclusions
+  -> governance synthesis: preserving auditability under AI-assisted delegation
+```
+
+This structure separates two questions that are often conflated: **what a formal result proves**, and **what evidence permits that result, explanation, or repair to be reported outside its original representation**.
+
 ## From Projects to Contribution
 
 | Project | What it investigates | Why it matters beyond the project |
@@ -83,17 +114,20 @@ The failure often occurs outside the model itself:
 
 ## Selected Research
 
+- **Mapping the SAT/UNSAT Frontier of Sen's Liberal Paradox at n=2, m=4: An Auditable Possibility Atlas with Proof- and Witness-Carrying Evidence** (2026)<br>
+  Establishes the audited Sen24 base case across 32 axiom configurations, separating semantic proof, CNF audit, UNSAT evidence, and validated SAT witnesses. [jxiv](https://doi.org/10.51094/jxiv.3383)
+
 - **The Sen Liberal Paradox at Family Scale: A Kernel-Checked Proof-Layer Lift, Its Witness/Audit Boundary, and a Transfer Contract** (2026)<br>
-  Separates kernel-checked proof transfer from the additional encoding contract required to transfer a finite CNF witness. [Preprint](https://www.researchgate.net/publication/405985133_The_Sen_Liberal_Paradox_at_Family_Scale_A_Kernel-Checked_Proof-Layer_Lift_Its_WitnessAudit_Boundary_and_a_Transfer_Contract)
+  Separates kernel-checked proof transfer from the additional encoding contract required to transfer a finite CNF witness. Submitted to SSRN; not yet public. [Title and abstract record](https://www.researchgate.net/publication/405985133_The_Sen_Liberal_Paradox_at_Family_Scale_A_Kernel-Checked_Proof-Layer_Lift_Its_WitnessAudit_Boundary_and_a_Transfer_Contract)
 
 - **Abstraction Contracts and Report-Level Non-Determinacy of Exploitability Claims** (2026)<br>
-  Shows why an abstract report alone does not determine original-game exploitability and specifies the contract needed for an auditable claim. [Preprint](https://www.researchgate.net/publication/405980299_Abstraction_Contracts_and_Report-Level_Non-Determinacy_of_Exploitability_Claims)
+  Shows why an abstract report alone does not determine original-game exploitability and specifies the contract needed for an auditable claim. [Title and abstract record](https://www.researchgate.net/publication/405980299_Abstraction_Contracts_and_Report-Level_Non-Determinacy_of_Exploitability_Claims)
 
 - **自律遂行型 AI のシステミックリスクに対する権限制御型ガバナンス - モデル規制の補完としての権限構成単位アプローチ** (2026)<br>
-  Proposes the authority-configuration unit as a governance object for delegated execution, system connections, re-delegation, and impact scope. [Preprint](https://www.researchgate.net/publication/403772277_zilusuixingxing_AI_noshisutemikkurisukuniduisuruquanxianzhiyuxinggabanansu-moderuguizhinobuwantoshitenoquanxiangouchengdanweiapurochi)
+  Proposes the authority-configuration unit as a governance object for delegated execution, system connections, re-delegation, and impact scope. [Title and abstract record](https://www.researchgate.net/publication/403772277_zilusuixingxing_AI_noshisutemikkurisukuniduisuruquanxianzhiyuxinggabanansu-moderuguizhinobuwantoshitenoquanxiangouchengdanweiapurochi)
 
 - **Repair Explanations Are Not Canonical under Clause-Equivalent Encodings: Evidence from the Sen24 Base Case** (2026)<br>
-  Demonstrates that clause-equivalent encodings can support different repair explanations, making the representation contract part of the reportable claim. [Preprint](https://www.researchgate.net/publication/403714302_Repair_Explanations_Are_Not_Canonical_under_Clause-Equivalent_Encodings_Evidence_from_the_Sen24_Base_Case)
+  Demonstrates that clause-equivalent encodings can support different repair explanations, making the representation contract part of the reportable claim. Submitted to SSRN; not yet public. [Title and abstract record](https://www.researchgate.net/publication/403714302_Repair_Explanations_Are_Not_Canonical_under_Clause-Equivalent_Encodings_Evidence_from_the_Sen24_Base_Case)
 
 - **Making the Host Rule Explicit in Monty Hall-Type Problems: A Pedagogical Note** (2026)<br>
   Models the host protocol explicitly to distinguish probabilistic problems that share a verbal surface form but imply different posteriors. [SSRN](https://doi.org/10.2139/ssrn.6463484)

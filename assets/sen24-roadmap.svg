@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+  <title id="title">Sen24 research program roadmap</title>
+  <desc id="desc">Six milestones from an audited finite base case through representation-sensitive repair and family-scale transfer to positive theory and governance synthesis.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="0.58" stop-color="#102a43"/>
+      <stop offset="1" stop-color="#0b3b42"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="0.55" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#020617" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="510" rx="24" fill="url(#bg)"/>
+  <circle cx="1090" cy="55" r="230" fill="#5eead4" fill-opacity="0.035"/>
+  <circle cx="125" cy="470" r="220" fill="#60a5fa" fill-opacity="0.035"/>
+
+  <text x="60" y="62" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700">
+    Sen24 Research Program
+  </text>
+  <text x="60" y="94" fill="#a5b4c7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">
+    From an audited finite impossibility case to reportable AI-assisted institutional decisions
+  </text>
+
+  <path d="M150 164 H1050" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#dbeafe">
+    <circle cx="150" cy="164" r="9"/>
+    <circle cx="330" cy="164" r="9"/>
+    <circle cx="510" cy="164" r="9"/>
+    <circle cx="690" cy="164" r="9"/>
+    <circle cx="870" cy="164" r="9"/>
+    <circle cx="1050" cy="164" r="9"/>
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" filter="url(#shadow)">
+    <g>
+      <rect x="65" y="195" width="170" height="190" rx="15" fill="#10243a" stroke="#60a5fa" stroke-opacity="0.55"/>
+      <text x="85" y="228" fill="#93c5fd" font-size="15" font-weight="700">M1</text>
+      <text x="85" y="258" fill="#f8fafc" font-size="17" font-weight="700">Audited base case</text>
+      <text x="85" y="289" fill="#cbd5e1" font-size="14">
+        <tspan x="85" dy="0">SAT/UNSAT frontier</tspan>
+        <tspan x="85" dy="21">Proof + witness</tspan>
+        <tspan x="85" dy="21">Audit contract</tspan>
+      </text>
+      <rect x="85" y="343" width="116" height="24" rx="12" fill="#1d4ed8" fill-opacity="0.58"/>
+      <text x="143" y="360" fill="#dbeafe" text-anchor="middle" font-size="12" font-weight="600">PUBLIC · JXIV</text>
+    </g>
+
+    <g>
+      <rect x="245" y="195" width="170" height="190" rx="15" fill="#10243a" stroke="#60a5fa" stroke-opacity="0.55"/>
+      <text x="265" y="228" fill="#93c5fd" font-size="15" font-weight="700">M1.5</text>
+      <text x="265" y="258" fill="#f8fafc" font-size="17" font-weight="700">Repair is not</text>
+      <text x="265" y="279" fill="#f8fafc" font-size="17" font-weight="700">canonical</text>
+      <text x="265" y="310" fill="#cbd5e1" font-size="14">
+        <tspan x="265" dy="0">Equivalent encodings,</tspan>
+        <tspan x="265" dy="21">different explanations</tspan>
+      </text>
+      <rect x="265" y="343" width="128" height="24" rx="12" fill="#b45309" fill-opacity="0.66"/>
+      <text x="329" y="359" fill="#fef3c7" text-anchor="middle" font-size="9.5" font-weight="600">COMPLETE · SSRN PENDING</text>
+    </g>
+
+    <g>
+      <rect x="425" y="195" width="170" height="190" rx="15" fill="#10243a" stroke="#5eead4" stroke-opacity="0.55"/>
+      <text x="445" y="228" fill="#5eead4" font-size="15" font-weight="700">M2</text>
+      <text x="445" y="258" fill="#f8fafc" font-size="17" font-weight="700">Proof-layer lift</text>
+      <text x="445" y="289" fill="#cbd5e1" font-size="14">
+        <tspan x="445" dy="0">Family-scale theorem</tspan>
+        <tspan x="445" dy="21">Witness/audit</tspan>
+        <tspan x="445" dy="21">scope wall</tspan>
+      </text>
+      <rect x="445" y="343" width="128" height="24" rx="12" fill="#b45309" fill-opacity="0.66"/>
+      <text x="509" y="359" fill="#fef3c7" text-anchor="middle" font-size="9.5" font-weight="600">COMPLETE · SSRN PENDING</text>
+    </g>
+
+    <g>
+      <rect x="605" y="195" width="170" height="190" rx="15" fill="#10243a" stroke="#5eead4" stroke-opacity="0.55"/>
+      <text x="625" y="228" fill="#5eead4" font-size="15" font-weight="700">M2.1</text>
+      <text x="625" y="258" fill="#f8fafc" font-size="17" font-weight="700">Dimensional</text>
+      <text x="625" y="279" fill="#f8fafc" font-size="17" font-weight="700">sensitivity</text>
+      <text x="625" y="310" fill="#cbd5e1" font-size="14">
+        <tspan x="625" dy="0">Persists in alternatives;</tspan>
+        <tspan x="625" dy="21">stops across voters</tspan>
+      </text>
+      <rect x="625" y="343" width="106" height="24" rx="12" fill="#047857" fill-opacity="0.64"/>
+      <text x="678" y="360" fill="#d1fae5" text-anchor="middle" font-size="12" font-weight="600">COMPLETE</text>
+    </g>
+
+    <g>
+      <rect x="785" y="195" width="170" height="190" rx="15" fill="#10243a" stroke="#c4b5fd" stroke-opacity="0.5"/>
+      <text x="805" y="228" fill="#c4b5fd" font-size="15" font-weight="700">M3</text>
+      <text x="805" y="258" fill="#f8fafc" font-size="17" font-weight="700">Positive theory</text>
+      <text x="805" y="289" fill="#cbd5e1" font-size="14">
+        <tspan x="805" dy="0">Liberal-origin result</tspan>
+        <tspan x="805" dy="21">Grouped invariance</tspan>
+        <tspan x="805" dy="21">Arrow foothold</tspan>
+      </text>
+      <rect x="805" y="343" width="80" height="24" rx="12" fill="#6d28d9" fill-opacity="0.55"/>
+      <text x="845" y="360" fill="#ede9fe" text-anchor="middle" font-size="12" font-weight="600">PLANNED</text>
+    </g>
+
+    <g>
+      <rect x="965" y="195" width="170" height="190" rx="15" fill="#10243a" stroke="#c4b5fd" stroke-opacity="0.5"/>
+      <text x="985" y="228" fill="#c4b5fd" font-size="15" font-weight="700">M4</text>
+      <text x="985" y="258" fill="#f8fafc" font-size="17" font-weight="700">Governance</text>
+      <text x="985" y="279" fill="#f8fafc" font-size="17" font-weight="700">synthesis</text>
+      <text x="985" y="310" fill="#cbd5e1" font-size="14">
+        <tspan x="985" dy="0">Auditability under</tspan>
+        <tspan x="985" dy="21">AI delegation</tspan>
+      </text>
+      <rect x="985" y="343" width="80" height="24" rx="12" fill="#6d28d9" fill-opacity="0.55"/>
+      <text x="1025" y="360" fill="#ede9fe" text-anchor="middle" font-size="12" font-weight="600">PLANNED</text>
+    </g>
+  </g>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="65" y="420" width="350" height="45" rx="10" fill="#60a5fa" fill-opacity="0.10" stroke="#60a5fa" stroke-opacity="0.24"/>
+    <text x="240" y="448" fill="#bfdbfe" text-anchor="middle" font-size="14" font-weight="600">FOUNDATION: audited case + negative discovery</text>
+
+    <rect x="425" y="420" width="350" height="45" rx="10" fill="#5eead4" fill-opacity="0.09" stroke="#5eead4" stroke-opacity="0.24"/>
+    <text x="600" y="448" fill="#99f6e4" text-anchor="middle" font-size="14" font-weight="600">TRANSFER: theorem lift + witness boundary</text>
+
+    <rect x="785" y="420" width="350" height="45" rx="10" fill="#c4b5fd" fill-opacity="0.09" stroke="#c4b5fd" stroke-opacity="0.24"/>
+    <text x="960" y="448" fill="#ddd6fe" text-anchor="middle" font-size="14" font-weight="600">SYNTHESIS: positive theory + AI governance</text>
+  </g>
+</svg>
