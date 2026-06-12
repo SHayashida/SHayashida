@@ -120,8 +120,8 @@ This structure separates two questions that are often conflated: **what a formal
 - **The Sen Liberal Paradox at Family Scale: A Kernel-Checked Proof-Layer Lift, Its Witness/Audit Boundary, and a Transfer Contract** (2026)<br>
   Separates kernel-checked proof transfer from the additional encoding contract required to transfer a finite CNF witness. Submitted to SSRN; not yet public. [Title and abstract record](https://www.researchgate.net/publication/405985133_The_Sen_Liberal_Paradox_at_Family_Scale_A_Kernel-Checked_Proof-Layer_Lift_Its_WitnessAudit_Boundary_and_a_Transfer_Contract)
 
-- **Abstraction Contracts and Report-Level Non-Determinacy of Exploitability Claims** (2026)<br>
-  Shows why an abstract report alone does not determine original-game exploitability and specifies the contract needed for an auditable claim. [Title and abstract record](https://www.researchgate.net/publication/405980299_Abstraction_Contracts_and_Report-Level_Non-Determinacy_of_Exploitability_Claims)
+- **Abstraction Contracts and Report-Level Non-Determinacy of Exploitability Claims** (May 27, 2026)<br>
+  Uses AI poker evaluation as a case study to show why an abstract report alone does not determine original-game exploitability, and specifies the additional contract needed for an auditable claim. [SSRN](https://ssrn.com/abstract=6842485)
 
 - **自律遂行型 AI のシステミックリスクに対する権限制御型ガバナンス - モデル規制の補完としての権限構成単位アプローチ** (2026)<br>
   Proposes the authority-configuration unit as a governance object for delegated execution, system connections, re-delegation, and impact scope. [Title and abstract record](https://www.researchgate.net/publication/403772277_zilusuixingxing_AI_noshisutemikkurisukuniduisuruquanxianzhiyuxinggabanansu-moderuguizhinobuwantoshitenoquanxiangouchengdanweiapurochi)
