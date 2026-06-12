@@ -61,8 +61,8 @@
         <tspan x="265" dy="0">Equivalent encodings,</tspan>
         <tspan x="265" dy="21">different explanations</tspan>
       </text>
-      <rect x="265" y="343" width="128" height="24" rx="12" fill="#b45309" fill-opacity="0.66"/>
-      <text x="329" y="359" fill="#fef3c7" text-anchor="middle" font-size="9.5" font-weight="600">COMPLETE · SSRN PENDING</text>
+      <rect x="265" y="343" width="116" height="24" rx="12" fill="#047857" fill-opacity="0.64"/>
+      <text x="323" y="360" fill="#d1fae5" text-anchor="middle" font-size="12" font-weight="600">PUBLIC · SSRN</text>
     </g>
 
     <g>
