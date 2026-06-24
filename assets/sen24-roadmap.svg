@@ -68,14 +68,14 @@
     <g>
       <rect x="425" y="195" width="170" height="190" rx="15" fill="#10243a" stroke="#5eead4" stroke-opacity="0.55"/>
       <text x="445" y="228" fill="#5eead4" font-size="15" font-weight="700">M2</text>
-      <text x="445" y="258" fill="#f8fafc" font-size="17" font-weight="700">Proof-layer lift</text>
+      <text x="445" y="258" fill="#f8fafc" font-size="17" font-weight="700">Semantic basis</text>
       <text x="445" y="289" fill="#cbd5e1" font-size="14">
-        <tspan x="445" dy="0">Family-scale theorem</tspan>
-        <tspan x="445" dy="21">Witness/audit</tspan>
-        <tspan x="445" dy="21">scope wall</tspan>
+        <tspan x="445" dy="0">Proof-layer bridge</tspan>
+        <tspan x="445" dy="21">Artifact boundary</tspan>
+        <tspan x="445" dy="21">Transfer contract</tspan>
       </text>
-      <rect x="445" y="343" width="128" height="24" rx="12" fill="#b45309" fill-opacity="0.66"/>
-      <text x="509" y="359" fill="#fef3c7" text-anchor="middle" font-size="9.5" font-weight="600">COMPLETE · SSRN PENDING</text>
+      <rect x="445" y="343" width="116" height="24" rx="12" fill="#047857" fill-opacity="0.64"/>
+      <text x="503" y="360" fill="#d1fae5" text-anchor="middle" font-size="12" font-weight="600">PUBLIC · SSRN</text>
     </g>
 
     <g>

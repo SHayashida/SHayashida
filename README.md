@@ -56,13 +56,13 @@ The broader point is governance-facing: AI-mediated institutions should not mere
 
 Sen24 uses the fixed case of **2 voters and 4 alternatives** as a minimal audited laboratory. The program does not stop at proving an impossibility result. It asks what can be transferred, what changes when the representation changes, which repairs are genuinely invariant, and what an AI-assisted institution would need to report for its conclusions to remain reviewable.
 
-**Program status:** research is complete through **M2.1**. M1 is publicly available on jxiv, and M1.5 was published on SSRN on June 12, 2026. The M2 manuscript has been submitted to SSRN but is not yet public; its SSRN DOI link will be added after publication.
+**Program status:** research is complete through **M2.1**. M1 is publicly available on jxiv, M1.5 was published on SSRN on June 12, 2026, and M2 was published on SSRN on June 2, 2026.
 
 | Milestone | Central question and contribution | Corresponding paper or artifact | Current state |
 |---|---|---|---|
 | **M1: Audited base case** | Can the SAT/UNSAT frontier be mapped with explicit semantic, encoding, proof, witness, and audit boundaries? Establishes the finite Sen24 laboratory and its audit contract. | [*Mapping the SAT/UNSAT Frontier of Sen's Liberal Paradox at n=2, m=4*](https://doi.org/10.51094/jxiv.3383) | Research complete; preprint published on jxiv |
 | **M1.5: Representation-sensitive repair** | Do equivalent encodings yield the same repair explanation? Shows that repair explanations need not be canonical even under clause-equivalent encodings. | [*Repair Explanations are Not Canonical under Clause-Equivalent Encodings*](https://doi.org/10.2139/ssrn.6842738) | Research complete; published on SSRN on June 12, 2026 |
-| **M2: Proof-layer transfer** | What transfers from Sen24 to the finite family? Kernel-checks a semantic lift while proving a scope wall: the base-case CNF witness and audit contract do not automatically transfer. | *The Sen Liberal Paradox at Family Scale* ([title and abstract record](https://www.researchgate.net/publication/405985133_The_Sen_Liberal_Paradox_at_Family_Scale_A_Kernel-Checked_Proof-Layer_Lift_Its_WitnessAudit_Boundary_and_a_Transfer_Contract)) · [reproducibility snapshot](https://doi.org/10.5281/zenodo.20468650) | Research complete; submitted to SSRN, not yet public |
+| **M2: Proof-layer transfer** | What transfers from Sen24 to the finite family? Kernel-checks a semantic lift while proving a scope wall: the base-case CNF witness and audit contract do not automatically transfer. | [*A Finite Semantic Obstruction Basis for Sen's Liberal Paradox*](https://ssrn.com/abstract=6869000) · [reproducibility snapshot](https://doi.org/10.5281/zenodo.20468650) | Research complete; published on SSRN on June 2, 2026 |
 | **M2.1: Dimensional sensitivity** | Where does the M1.5 non-canonicity witness survive? It persists when alternatives expand from `(2,4)` to `(2,5)`, while the strong clause-multiset-equivalence shield stops along the voter dimension at `(3,4)`. | [Two-sided M2.1 result note](https://github.com/SHayashida/Sen-Lean4/blob/main/docs/m2_1_status_summary.md) | Research complete; paper not yet public |
 | **M3: Reportability contracts** | Under which explicit grouped-invariance and scope conditions can representation-sensitive repair claims become reportable? | *Reportability Contracts for Representation-Sensitive Repair Claims in Social Choice* | Working paper / theorem note in preparation |
 | **M4: Governance synthesis** | Under which delegation and abstraction contracts is auditability preserved when AI systems participate in institutional decisions? Connects the formal program to AI governance. | Synthesis paper planned; title and claim boundary not yet frozen | Planned theorem and paper |
@@ -87,8 +87,8 @@ This structure separates two questions that are often conflated: **what a formal
 - **Repair Explanations are Not Canonical under Clause-Equivalent Encodings: Evidence from the Sen24 Base Case** (June 12, 2026)<br>
   Demonstrates that clause-equivalent encodings can support different repair explanations, making the representation contract part of the reportable claim. [SSRN](https://doi.org/10.2139/ssrn.6842738)
 
-- **The Sen Liberal Paradox at Family Scale: A Kernel-Checked Proof-Layer Lift, Its Witness/Audit Boundary, and a Transfer Contract** (2026)<br>
-  Separates kernel-checked proof transfer from the additional encoding contract required to transfer a finite CNF witness. Submitted to SSRN; not yet public. [Title and abstract record](https://www.researchgate.net/publication/405985133_The_Sen_Liberal_Paradox_at_Family_Scale_A_Kernel-Checked_Proof-Layer_Lift_Its_WitnessAudit_Boundary_and_a_Transfer_Contract)
+- **A Finite Semantic Obstruction Basis for Sen's Liberal Paradox: A Kernel-Checked Proof-Layer Bridge and Its Artifact Boundary** (June 2, 2026)<br>
+  Separates kernel-checked proof-layer transfer from the artifact boundary required before a finite witness or audit contract can be reported at family scale. [SSRN](https://ssrn.com/abstract=6869000)
 
 <details>
 <summary>Additional publication records</summary>
