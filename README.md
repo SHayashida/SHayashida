@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Shunya Hayashida - abstraction contracts for auditable social choice and AI-mediated governance" width="100%" />
+  <img src="assets/header.svg" alt="Shunya Hayashida - AI governance, alignment evaluations, and auditable social choice" width="100%" />
 </p>
 
 <p align="center">
@@ -12,9 +12,11 @@
 
 ## Research Focus
 
-**I study abstraction contracts for auditable social choice and AI-mediated governance.**
+**I build formal and empirical tools for auditing when AI-mediated decisions, preference aggregation outputs, and alignment evaluations can be safely reported outside the representation that produced them.**
 
-My work asks what must remain explicit when social decisions are converted into formal models, datasets, AI reports, repairs, or delegated actions. The core concern is **reportability**: when is a claim safe to state outside the representation that produced it?
+My theoretical spine is **Sen24**: a social-choice research program on abstraction contracts, representation-sensitive repair, and reportability. My applied bridge is AI-mediated decision-making: evaluation reports, exploitability claims, governance artifacts, and audit trails for systems whose conclusions travel across models, datasets, organizations, or policy settings.
+
+I am orienting this work toward roles in **AI governance, alignment evaluations, research engineering, and technical policy** at frontier or frontier-adjacent AI organizations.
 
 ## Current Flagship
 
@@ -25,6 +27,15 @@ My work asks what must remain explicit when social decisions are converted into 
 This project builds on the completed Sen24 sequence through M2.1. The negative results show that repair explanations and witness claims can depend on representation and dimension. The M3 goal is to identify positive conditions under which repair claims become reportable: what invariance, grouping, evidence, and scope contracts are sufficient for a social-choice repair claim to travel without hiding the value judgments that made it possible.
 
 The broader point is governance-facing: AI-mediated institutions should not merely output recommendations or explanations. They should make clear which representation was used, which repair was selected, what evidence supports the claim, and where the claim stops.
+
+## Hiring Signal
+
+| Signal | Evidence |
+|---|---|
+| **Formal reasoning under explicit scope boundaries** | Lean 4 / SAT-LRAT Sen24 artifacts separate semantic proof, CNF witness, audit contract, and transfer boundary. |
+| **Evaluation-report skepticism** | AI poker abstraction-contract work shows how a report-level exploitability claim can fail to determine the original-game claim without an explicit mapping contract. |
+| **Governance-to-artifact translation** | AI Audit Control Matrix turns governance claims into reviewable controls, evidence, test procedures, approval logic, and assurance limits. |
+| **Research infrastructure judgment** | TruthWeave prototypes claim-source bindings, admissibility rules, reviewer packets, provenance gates, and executable verification paths. |
 
 ## Core Work
 
@@ -37,8 +48,8 @@ The broader point is governance-facing: AI-mediated institutions should not mere
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://ssrn.com/abstract=6842485">Abstraction Contracts</a></h3>
-      <p>AI poker audit research showing that an abstract report can fail to determine original-game exploitability without an explicit abstraction contract.</p>
-      <p><code>evaluation claims</code> <code>exploitability</code> <code>reportability</code></p>
+      <p>Evaluation-audit research showing how report-level claims can fail to determine the system-level claim without an explicit abstraction contract.</p>
+      <p><code>alignment evals</code> <code>evaluation claims</code> <code>reportability</code></p>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/SHayashida/TruthWeave">TruthWeave</a></h3>
@@ -47,6 +58,18 @@ The broader point is governance-facing: AI-mediated institutions should not mere
     </td>
   </tr>
 </table>
+
+## Application Bridge: AI-Mediated Decision-Making
+
+The job-market bridge from Sen24 is not a separate theme; it is the same reportability problem in applied form. In social choice, a repair claim may fail to travel across representations. In alignment evaluations or AI governance, an evaluation score, exploitability report, model-risk claim, or oversight conclusion can fail in the same way.
+
+My applied work therefore focuses on artifacts that an evaluator, governance team, or technical policy group can inspect:
+
+- what representation produced the result;
+- what mapping permits the result to be reported outside that representation;
+- what evidence is admissible;
+- what independent checks were run;
+- what remains outside the claim boundary.
 
 ## Sen24 Research Program
 
