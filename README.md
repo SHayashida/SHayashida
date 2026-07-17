@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Shunya Hayashida - AI governance, alignment evaluations, and auditable social choice" width="100%" />
+  <img src="assets/header.svg" alt="Shunya Hayashida - trustworthy AI, formal verification, and auditability research" width="100%" />
 </p>
 
 <p align="center">
@@ -14,15 +14,19 @@
 
 **I build formal and empirical tools for auditing when AI-mediated decisions, preference aggregation outputs, and alignment evaluations can be safely reported outside the representation that produced them.**
 
-My theoretical spine is **Sen24**: a social-choice research program on abstraction contracts, representation-sensitive repair, and reportability. My applied bridge is AI-mediated decision-making: evaluation reports, exploitability claims, governance artifacts, and audit trails for systems whose conclusions travel across models, datasets, organizations, or policy settings.
+My theoretical spine is **Sen24**: a formal-verification and software-engineering research program using social choice as the testbed for abstraction contracts, representation-sensitive repair, and reportability. My applied bridge is AI-mediated decision-making: evaluation reports, exploitability claims, governance artifacts, and audit trails for systems whose conclusions travel across models, datasets, organizations, or policy settings.
 
-I am orienting this work toward roles in **AI governance, alignment evaluations, research engineering, and technical policy** at frontier or frontier-adjacent AI organizations.
+I am orienting this work toward **Researcher / Research Engineer** roles in trustworthy AI, safety evaluations, technical policy, and AI governance at frontier or frontier-adjacent AI organizations.
+
+## Target Direction
+
+I am not currently optimizing for short-horizon LLM application demos. My near-term priority is to consolidate this line into peer-reviewed papers and, if the fit is right, a doctoral research program. The intended positioning is applied formal verification / software engineering for trustworthy AI systems: making claims, evaluations, and governance artifacts technically inspectable before they are used in product, policy, or institutional settings.
 
 ## Current Flagship
 
 ### Reportability Contracts for Representation-Sensitive Repair Claims in Social Choice
 
-**Status:** M3 working paper / theorem note in preparation.
+**Status:** M3 working paper / theorem note in preparation, after three public Sen24 foundation papers.
 
 This project builds on the completed Sen24 sequence through M2.1. The negative results show that repair explanations and witness claims can depend on representation and dimension. The M3 goal is to identify positive conditions under which repair claims become reportable: what invariance, grouping, evidence, and scope contracts are sufficient for a social-choice repair claim to travel without hiding the value judgments that made it possible.
 
@@ -32,8 +36,8 @@ The broader point is governance-facing: AI-mediated institutions should not mere
 
 | Signal | Evidence |
 |---|---|
-| **Formal reasoning under explicit scope boundaries** | Lean 4 / SAT-LRAT Sen24 artifacts separate semantic proof, CNF witness, audit contract, and transfer boundary. |
-| **Evaluation-report skepticism** | AI poker abstraction-contract work shows how a report-level exploitability claim can fail to determine the original-game claim without an explicit mapping contract. |
+| **Formal verification under explicit scope boundaries** | Lean 4 / SAT-LRAT Sen24 artifacts separate semantic proof, CNF witness, audit contract, and transfer boundary. |
+| **Safety-evaluation reportability** | AI poker abstraction-contract work shows how a report-level exploitability claim can fail to determine the original-game claim without an explicit mapping contract. |
 | **Governance-to-artifact translation** | AI Audit Control Matrix turns governance claims into reviewable controls, evidence, test procedures, approval logic, and assurance limits. |
 | **Research infrastructure judgment** | TruthWeave prototypes claim-source bindings, admissibility rules, reviewer packets, provenance gates, and executable verification paths. |
 
@@ -43,8 +47,8 @@ The broader point is governance-facing: AI-mediated institutions should not mere
   <tr>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/SHayashida/Sen-Lean4">Sen24</a></h3>
-      <p>A staged social-choice research program: audited finite base case, representation-sensitive repair, proof-layer transfer, dimensional boundary, and M3 reportability contracts.</p>
-      <p><code>Lean 4</code> <code>SAT/LRAT</code> <code>social choice</code></p>
+      <p>A staged formal-verification program using social choice as the testbed: audited finite base case, representation-sensitive repair, proof-layer transfer, dimensional boundary, and M3 reportability contracts.</p>
+      <p><code>Lean 4</code> <code>SAT/LRAT</code> <code>formal methods</code></p>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://ssrn.com/abstract=6842485">Abstraction Contracts</a></h3>
@@ -77,9 +81,9 @@ My applied work therefore focuses on artifacts that an evaluator, governance tea
   <img src="assets/sen24-roadmap.svg" alt="Sen24 research roadmap from audited base case to governance synthesis" width="100%" />
 </p>
 
-Sen24 uses the fixed case of **2 voters and 4 alternatives** as a minimal audited laboratory. The program does not stop at proving an impossibility result. It asks what can be transferred, what changes when the representation changes, which repairs are genuinely invariant, and what an AI-assisted institution would need to report for its conclusions to remain reviewable.
+Sen24 uses the fixed case of **2 voters and 4 alternatives** as a minimal audited laboratory for formal verification and software-engineering questions about reportable claims. The program does not stop at proving an impossibility result. It asks what can be transferred, what changes when the representation changes, which repairs are genuinely invariant, and what an AI-assisted institution would need to report for its conclusions to remain reviewable.
 
-**Program status:** research is complete through **M2.1**. M1 is publicly available on jxiv, M1.5 was published on SSRN on June 12, 2026, and M2 was published on SSRN on June 2, 2026.
+**Program status:** research is complete through **M2.1**. The three Sen24 foundation papers are public: M1 on jxiv, M1.5 on SSRN, and M2 on SSRN. M3 is the next reportability-contract working paper.
 
 | Milestone | Central question and contribution | Corresponding paper or artifact | Current state |
 |---|---|---|---|
@@ -151,13 +155,13 @@ I use AI-assisted development extensively to turn research specifications into c
 
 ## Collaboration
 
-I am interested in focused research collaborations and advisory work at the intersection of:
+I am interested in focused research collaborations and future research roles at the intersection of:
 
-- AI-assisted collective and institutional decision-making
-- computational social choice and representation-sensitive repair
-- evaluations, provenance, and evidence-carrying research
+- formal verification and software engineering for trustworthy AI systems
+- safety evaluations, reportability, and evidence-carrying evaluation claims
+- AI-mediated institutional decision-making and governance artifacts
 - agentic AI authority, oversight, and auditability architecture
-- translation of formal results into technical notes and governance design
+- translation of formal results into technical notes, evaluation protocols, and policy-relevant artifacts
 
 For research context and publication identity, see [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida), [ORCID](https://orcid.org/0000-0002-5019-3758), [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132), and [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch). For implementation details, start with the repositories above.
 
