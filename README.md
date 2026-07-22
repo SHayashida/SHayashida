@@ -24,11 +24,11 @@ I am not currently optimizing for short-horizon LLM application demos. My near-t
 
 ## Current Flagship
 
-### Reportability Contracts for Representation-Sensitive Repair Claims in Social Choice
+### Reportability Contracts for Repair Explanations in Finite Social Choice From Raw Non-Canonicity to Contract-Relative Reporting
 
-**Status:** M3 working paper / theorem note in preparation, after three public Sen24 foundation papers.
+**Status:** M3 paper published on SSRN, following the M1, M1.5, and M2 Sen24 papers.
 
-This project builds on the completed Sen24 sequence through M2.1. The negative results show that repair explanations and witness claims can depend on representation and dimension. The M3 goal is to identify positive conditions under which repair claims become reportable: what invariance, grouping, evidence, and scope contracts are sufficient for a social-choice repair claim to travel without hiding the value judgments that made it possible.
+This project builds on the completed Sen24 sequence through M2.1. The negative results show that repair explanations and witness claims can depend on representation and dimension. M3 identifies positive conditions under which repair claims become reportable: what invariance, grouping, evidence, and scope contracts are sufficient for a social-choice repair claim to travel without hiding the value judgments that made it possible.
 
 The broader point is governance-facing: AI-mediated institutions should not merely output recommendations or explanations. They should make clear which representation was used, which repair was selected, what evidence supports the claim, and where the claim stops.
 
@@ -83,15 +83,15 @@ My applied work therefore focuses on artifacts that an evaluator, governance tea
 
 Sen24 uses the fixed case of **2 voters and 4 alternatives** as a minimal audited laboratory for formal verification and software-engineering questions about reportable claims. The program does not stop at proving an impossibility result. It asks what can be transferred, what changes when the representation changes, which repairs are genuinely invariant, and what an AI-assisted institution would need to report for its conclusions to remain reviewable.
 
-**Program status:** research is complete through **M2.1**. The three Sen24 foundation papers are public: M1 on jxiv, M1.5 on SSRN, and M2 on SSRN. M3 is the next reportability-contract working paper.
+**Program status:** M1, M1.5, M2, and M3 are public; M2.1 is research-complete with its paper not yet public. M1 is on jxiv, and M1.5, M2, and M3 are on SSRN.
 
 | Milestone | Central question and contribution | Corresponding paper or artifact | Current state |
 |---|---|---|---|
 | **M1: Audited base case** | Can the SAT/UNSAT frontier be mapped with explicit semantic, encoding, proof, witness, and audit boundaries? Establishes the finite Sen24 laboratory and its audit contract. | [*Mapping the SAT/UNSAT Frontier of Sen's Liberal Paradox at n=2, m=4*](https://doi.org/10.51094/jxiv.3383) | Research complete; preprint published on jxiv |
 | **M1.5: Representation-sensitive repair** | Do equivalent encodings yield the same repair explanation? Shows that repair explanations need not be canonical even under clause-equivalent encodings. | [*Repair Explanations are Not Canonical under Clause-Equivalent Encodings*](https://doi.org/10.2139/ssrn.6842738) | Research complete; published on SSRN on June 12, 2026 |
-| **M2: Proof-layer transfer** | What transfers from Sen24 to the finite family? Kernel-checks a semantic lift while proving a scope wall: the base-case CNF witness and audit contract do not automatically transfer. | [*A Finite Semantic Obstruction Basis for Sen's Liberal Paradox*](https://ssrn.com/abstract=6869000) · [reproducibility snapshot](https://doi.org/10.5281/zenodo.20468650) | Research complete; published on SSRN on June 2, 2026 |
+| **M2: Proof-layer transfer** | What transfers from Sen24 to the finite family? Kernel-checks a semantic lift while proving a scope wall: the base-case CNF witness and audit contract do not automatically transfer. | [*A Finite Semantic Obstruction Basis for Sen's Liberal Paradox*](https://ssrn.com/abstract=6869000) · [reproducibility snapshot](https://doi.org/10.5281/zenodo.20468650) | Research complete; published on SSRN on June 23, 2026 |
 | **M2.1: Dimensional sensitivity** | Where does the M1.5 non-canonicity witness survive? It persists when alternatives expand from `(2,4)` to `(2,5)`, while the strong clause-multiset-equivalence shield stops along the voter dimension at `(3,4)`. | [Two-sided M2.1 result note](https://github.com/SHayashida/Sen-Lean4/blob/main/docs/m2_1_status_summary.md) | Research complete; paper not yet public |
-| **M3: Reportability contracts** | Under which explicit grouped-invariance and scope conditions can representation-sensitive repair claims become reportable? | *Reportability Contracts for Representation-Sensitive Repair Claims in Social Choice* | Working paper / theorem note in preparation |
+| **M3: Reportability contracts** | Under which explicit grouped-invariance and scope conditions can representation-sensitive repair claims become reportable? | [*Reportability Contracts for Repair Explanations in Finite Social Choice From Raw Non-Canonicity to Contract-Relative Reporting*](https://ssrn.com/abstract=7019100) | Research complete; published on SSRN on June 27, 2026 |
 | **M4: Governance synthesis** | Under which delegation and abstraction contracts is auditability preserved when AI systems participate in institutional decisions? Connects the formal program to AI governance. | Synthesis paper planned; title and claim boundary not yet frozen | Planned theorem and paper |
 
 The research arc is:
@@ -116,6 +116,9 @@ This structure separates two questions that are often conflated: **what a formal
 
 - **A Finite Semantic Obstruction Basis for Sen's Liberal Paradox: A Kernel-Checked Proof-Layer Bridge and Its Artifact Boundary** (June 2, 2026)<br>
   Separates kernel-checked proof-layer transfer from the artifact boundary required before a finite witness or audit contract can be reported at family scale. [SSRN](https://ssrn.com/abstract=6869000)
+
+- **Reportability Contracts for Repair Explanations in Finite Social Choice From Raw Non-Canonicity to Contract-Relative Reporting** (June 27, 2026)<br>
+  Establishes contract-relative conditions under which representation-sensitive repair explanations can be reported, turning raw non-canonicity into an explicit reporting problem. [SSRN](https://ssrn.com/abstract=7019100)
 
 <details>
 <summary>Additional publication records</summary>
