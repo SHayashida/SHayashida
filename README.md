@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Shunya Hayashida - trustworthy AI, formal verification, and auditability research" width="100%" />
+  <img src="assets/header.svg" alt="Shunya Hayashida - technical accountability, AI assurance, and formal verification research" width="100%" />
 </p>
 
 <p align="center">
@@ -12,33 +12,33 @@
 
 ## Research Focus
 
-**I build formal and empirical tools for auditing when AI-mediated decisions, preference aggregation outputs, and alignment evaluations can be safely reported outside the representation that produced them.**
+**I build formal and empirical tools for technical accountability: determining when AI-mediated decisions, evaluation outputs, and software-repair recommendations can be safely reported outside the representation that produced them.**
 
-My theoretical spine is **Sen24**: a formal-verification and software-engineering research program using social choice as the testbed for abstraction contracts, representation-sensitive repair, and reportability. My applied bridge is AI-mediated decision-making: evaluation reports, exploitability claims, governance artifacts, and audit trails for systems whose conclusions travel across models, datasets, organizations, or policy settings.
+My research sits at the intersection of **Technical Accountability, AI Assurance, and formal verification**. I work on explicit claim boundaries, evidence-carrying evaluations, representation-sensitive repair, and reproducible assurance artifacts for conclusions that travel across models, datasets, software interfaces, organizations, or policy settings.
 
-I am orienting this work toward **Researcher / Research Engineer** roles in trustworthy AI, safety evaluations, technical policy, and AI governance at frontier or frontier-adjacent AI organizations.
+I am orienting this work toward **Researcher / Research Engineer** roles in AI assurance, safety evaluations, technical policy, and accountable AI systems at frontier or frontier-adjacent AI organizations.
 
 ## Target Direction
 
-I am not currently optimizing for short-horizon LLM application demos. My near-term priority is to consolidate this line into peer-reviewed papers and, if the fit is right, a doctoral research program. The intended positioning is applied formal verification / software engineering for trustworthy AI systems: making claims, evaluations, and governance artifacts technically inspectable before they are used in product, policy, or institutional settings.
+I am not currently optimizing for short-horizon LLM application demos. My near-term priority is to consolidate this line into peer-reviewed papers and, if the fit is right, a doctoral research program. The intended positioning is applied formal verification / software engineering for AI assurance: making claims, evaluations, repair recommendations, and governance artifacts technically inspectable before they are used in product, policy, or institutional settings.
 
-## Current Flagship
+## Current Research
 
-### Reportability Contracts for Repair Explanations in Finite Social Choice From Raw Non-Canonicity to Contract-Relative Reporting
+### Technical Accountability for Reportable Repair Explanations
 
-**Status:** M3 paper published on SSRN, following the M1, M1.5, and M2 Sen24 papers.
+**Current paper:** [*Reportability Contracts for Repair Explanations in Finite Social Choice From Raw Non-Canonicity to Contract-Relative Reporting*](https://ssrn.com/abstract=7019100) (M3, SSRN, June 27, 2026).
 
-This project builds on the completed Sen24 sequence through M2.1. The negative results show that repair explanations and witness claims can depend on representation and dimension. M3 identifies positive conditions under which repair claims become reportable: what invariance, grouping, evidence, and scope contracts are sufficient for a social-choice repair claim to travel without hiding the value judgments that made it possible.
+The central question is when a low-level technical repair can be compressed into a higher-level explanation without changing what is justified. The work makes invariance, grouping, evidence, and scope contracts explicit, so a report can state what it preserves, what it omits, and where its validity stops.
 
-The broader point is governance-facing: AI-mediated institutions should not merely output recommendations or explanations. They should make clear which representation was used, which repair was selected, what evidence supports the claim, and where the claim stops.
+The original discovery case was finite social choice (Sen24). It is now one originating case for a broader AI-assurance problem that also appears in formal software repair, safety evaluations, and AI governance: a technically valid output is not automatically a safely reportable conclusion.
 
 ## Hiring Signal
 
 | Signal | Evidence |
 |---|---|
-| **Formal verification under explicit scope boundaries** | Lean 4 / SAT-LRAT Sen24 artifacts separate semantic proof, CNF witness, audit contract, and transfer boundary. |
-| **Safety-evaluation reportability** | AI poker abstraction-contract work shows how a report-level exploitability claim can fail to determine the original-game claim without an explicit mapping contract. |
-| **Governance-to-artifact translation** | AI Audit Control Matrix turns governance claims into reviewable controls, evidence, test procedures, approval logic, and assurance limits. |
+| **Formal verification and repair assurance** | [Dafny finite audit](https://github.com/SHayashida/dafny-m3-repair) measures caller/callee and implementation repairs under local and closed-world scopes, with independent recomputation, fault injection, and integrity manifests. |
+| **Evaluation reportability** | AI poker abstraction-contract work shows how a report-level exploitability claim can fail to determine the system-level claim without an explicit mapping contract. |
+| **Governance-to-assurance translation** | AI Audit Control Matrix turns governance claims into reviewable controls, evidence, test procedures, approval logic, and assurance limits. |
 | **Research infrastructure judgment** | TruthWeave prototypes claim-source bindings, admissibility rules, reviewer packets, provenance gates, and executable verification paths. |
 
 ## Core Work
@@ -46,14 +46,14 @@ The broader point is governance-facing: AI-mediated institutions should not mere
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/SHayashida/Sen-Lean4">Sen24</a></h3>
-      <p>A staged formal-verification program using social choice as the testbed: audited finite base case, representation-sensitive repair, proof-layer transfer, dimensional boundary, and M3 reportability contracts.</p>
-      <p><code>Lean 4</code> <code>SAT/LRAT</code> <code>formal methods</code></p>
+      <h3><a href="https://github.com/SHayashida/dafny-m3-repair">Dafny Repair Assurance</a></h3>
+      <p>An executable finite audit of contract and implementation repairs, with local versus closed-world compatibility checks and measured reportability boundaries.</p>
+      <p><code>Dafny 4.11</code> <code>SMT verification</code> <code>pytest</code></p>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://ssrn.com/abstract=6842485">Abstraction Contracts</a></h3>
-      <p>Evaluation-audit research showing how report-level claims can fail to determine the system-level claim without an explicit abstraction contract.</p>
-      <p><code>alignment evals</code> <code>evaluation claims</code> <code>reportability</code></p>
+      <p>Evaluation-assurance research showing how a report can fail to determine the system-level claim without an explicit abstraction contract.</p>
+      <p><code>AI assurance</code> <code>evaluation claims</code> <code>reportability</code></p>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/SHayashida/TruthWeave">TruthWeave</a></h3>
@@ -63,9 +63,9 @@ The broader point is governance-facing: AI-mediated institutions should not mere
   </tr>
 </table>
 
-## Application Bridge: AI-Mediated Decision-Making
+## AI Assurance Applications
 
-The job-market bridge from Sen24 is not a separate theme; it is the same reportability problem in applied form. In social choice, a repair claim may fail to travel across representations. In alignment evaluations or AI governance, an evaluation score, exploitability report, model-risk claim, or oversight conclusion can fail in the same way.
+The reportability problem applies wherever an AI or software system emits a conclusion that someone else must rely on. An evaluation score, exploitability report, model-risk claim, repair recommendation, or oversight conclusion can fail to travel unless its representation, evidence, transformation, and scope are explicit.
 
 My applied work therefore focuses on artifacts that an evaluator, governance team, or technical policy group can inspect:
 
@@ -75,13 +75,13 @@ My applied work therefore focuses on artifacts that an evaluator, governance tea
 - what independent checks were run;
 - what remains outside the claim boundary.
 
-## Sen24 Research Program
+## Originating Case: Sen24
 
 <p align="center">
   <img src="assets/sen24-roadmap.svg" alt="Sen24 research roadmap from audited base case to governance synthesis" width="100%" />
 </p>
 
-Sen24 uses the fixed case of **2 voters and 4 alternatives** as a minimal audited laboratory for formal verification and software-engineering questions about reportable claims. The program does not stop at proving an impossibility result. It asks what can be transferred, what changes when the representation changes, which repairs are genuinely invariant, and what an AI-assisted institution would need to report for its conclusions to remain reviewable.
+Sen24 uses the fixed case of **2 voters and 4 alternatives** as the originating audited laboratory in which the reportability problem was discovered. It provides the formal basis for separating proof, witness, representation, repair, transfer, and reporting boundaries; it is not presented here as the primary application domain.
 
 **Program status:** M1, M1.5, M2, and M3 are public; M2.1 is research-complete with its paper not yet public. M1 is on jxiv, and M1.5, M2, and M3 are on SSRN.
 
@@ -106,7 +106,7 @@ audited finite base case
 
 This structure separates two questions that are often conflated: **what a formal result proves**, and **what evidence permits that result, explanation, or repair to be reported outside its original representation**.
 
-## Selected Papers
+## Selected Research Outputs
 
 - **Mapping the SAT/UNSAT Frontier of Sen's Liberal Paradox at n=2, m=4: An Auditable Possibility Atlas with Proof- and Witness-Carrying Evidence** (2026)<br>
   Establishes the audited Sen24 base case across 32 axiom configurations, separating semantic proof, CNF audit, UNSAT evidence, and validated SAT witnesses. [jxiv](https://doi.org/10.51094/jxiv.3383)
@@ -119,6 +119,9 @@ This structure separates two questions that are often conflated: **what a formal
 
 - **Reportability Contracts for Repair Explanations in Finite Social Choice From Raw Non-Canonicity to Contract-Relative Reporting** (June 27, 2026)<br>
   Establishes contract-relative conditions under which representation-sensitive repair explanations can be reported, turning raw non-canonicity into an explicit reporting problem. [SSRN](https://ssrn.com/abstract=7019100)
+
+- **Dafny M3 Repair Audit** (2026)<br>
+  An executable finite assurance artifact that measures repair candidates under declared scopes, independently recomputes its evidence, and reports where contract-relative exactness holds or fails. [Repository](https://github.com/SHayashida/dafny-m3-repair)
 
 <details>
 <summary>Additional publication records</summary>
@@ -136,9 +139,9 @@ Complete publication records: [ResearchGate](https://www.researchgate.net/profil
 
 </details>
 
-## Applied Governance Output
+## Applied Assurance Output
 
-[AI Audit Control Matrix](https://github.com/SHayashida/AI-Audit-Control-Matrix) is an applied governance artifact: a bounded auditability architecture for connecting AI governance claims to controls, evidence, test procedures, approval logic, monitoring, retest logic, and assurance limits. It is downstream of the research program rather than the main research identity.
+[AI Audit Control Matrix](https://github.com/SHayashida/AI-Audit-Control-Matrix) is an applied assurance artifact: a bounded accountability architecture for connecting AI governance claims to controls, evidence, test procedures, approval logic, monitoring, retest logic, and assurance limits.
 
 ## Research Method
 
@@ -150,7 +153,7 @@ social or governance question
   -> bounded conclusion with disclosed limits
 ```
 
-My responsibility is to formulate the question, define the contract, choose admissible evidence, design independent checks, inspect failure cases, and state the boundary of the claim. The resulting artifacts use **Python, Lean 4, SAT/LRAT verification, structured research pipelines, schemas, CI, and provenance records** where they improve inspectability.
+My responsibility is to formulate the question, define the contract, choose admissible evidence, design independent checks, inspect failure cases, and state the boundary of the claim. The resulting artifacts use **Dafny, Python, Lean 4, SMT and SAT/LRAT verification, structured research pipelines, schemas, CI, and provenance records** where they improve inspectability.
 
 I prefer artifacts that expose their own limits: proof boundaries, negative cases, source requirements, reproducible commands, observability constraints, and assurance ceilings.
 
@@ -160,7 +163,7 @@ I use AI-assisted development extensively to turn research specifications into c
 
 I am interested in focused research collaborations and future research roles at the intersection of:
 
-- formal verification and software engineering for trustworthy AI systems
+- formal verification and software engineering for technical accountability and AI assurance
 - safety evaluations, reportability, and evidence-carrying evaluation claims
 - AI-mediated institutional decision-making and governance artifacts
 - agentic AI authority, oversight, and auditability architecture
