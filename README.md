@@ -1,54 +1,69 @@
+# Shunya Hayashida
+
 <p align="center">
-  <img src="assets/header.svg" alt="Shunya Hayashida | Technical Accountability, AI Assurance, and Formal Verification" width="100%" />
+  <img src="assets/header.svg" width="760" alt="Shunya Hayashida, Independent Researcher. Formal Methods for System Assurance." />
 </p>
 
 ## Research
 
-**I study what a successful verification result still guarantees after a software contract changes.**
+**I study the guarantees that verification and evaluation evidence can support when specifications, representations, or abstraction assumptions change.**
 
-My research in **Technical Accountability and AI Assurance** connects formal verification with the evidence people need to assess a repair. I use program specifications, controlled experiments, and reproducible artifact audits to track which obligations a repair preserves and which conclusions reviewers can draw from the resulting evidence.
+My field is **formal methods**, with system and AI assurance as the research objective. I use mathematical proofs, model checking, and controlled computational experiments to determine when a result supports a claim about the original specification, system, or agent. Making those conditions explicit supports technical accountability.
 
-## Featured Research
+## Selected Research
 
-### When Verification Passes after Relaxation: Assurance-Aware Recovery of Contract-Based Programs
+### Assurance-Aware Recovery of Contract-Based Programs
 
-Relaxing a contract can make verification pass while changing the obligation being checked. This paper asks when an inclusion-minimal repair in a local verification scope preserves the information needed to assess assurance under a declared policy.
+**Question.** When verification passes after a contract is relaxed, which assurance claims survive the repair?
 
-A pinned upstream **Kani** harness provides a counterexample under the internal source-contract policy. Under the public source policy, a guard-only repair covers the target label in that same harness. A separate DivRem control records agreement across three repair selection strategies. The artifact documents the conditions for each result and records the public implementation claim as unresolved.
+**Result and scope.** Theorem 4.1 characterizes when filtering a finite family of successful edits to its inclusion-minimal members preserves the minimal assurance-label frontier. A pinned upstream Kani harness gives a counterexample under the internal source-contract policy. Under the public source policy, a guard-only repair covers the tested label. The public implementation claim remains unresolved. In the DivRem control, three tested strategies retained the same acceptable repair. The study establishes a distinction between assurance outcomes and leaves practical improvements in repair selection open.
 
-[Read the manuscript](https://github.com/SHayashida/assurance-aware-recovery/blob/main/manuscript/paper.pdf) · [Explore the companion artifact](https://github.com/SHayashida/assurance-aware-recovery) · [Reproduce the evidence](https://github.com/SHayashida/assurance-aware-recovery/blob/main/manuscript/REPRODUCIBILITY.md) · [Inspect the claim–evidence matrix](https://github.com/SHayashida/assurance-aware-recovery/blob/main/manuscript/CLAIM_EVIDENCE_MATRIX.csv)
+**Status.** Public manuscript and companion research artifact.
 
-The archived evidence can be checked offline with Python, without installing Kani. The checker reads the raw logs, recomputes the counterexample certificate, and checks the recorded control results.
+[Manuscript](https://github.com/SHayashida/assurance-aware-recovery/blob/main/manuscript/paper.pdf) · [Artifact](https://github.com/SHayashida/assurance-aware-recovery) · [Offline reproduction](https://github.com/SHayashida/assurance-aware-recovery/blob/main/manuscript/REPRODUCIBILITY.md) · [Claim–evidence matrix](https://github.com/SHayashida/assurance-aware-recovery/blob/main/manuscript/CLAIM_EVIDENCE_MATRIX.csv)
 
-## Methods in Practice
+### Abstraction Contracts and Sharp Bounds on Exploitability
 
-| Capability | Research evidence |
-| --- | --- |
-| **Model checking and reproducible experiments** | Kani harness replay, finite and SMT models, and Python checks that recompute results from archived evidence. [Assurance-Aware Recovery](https://github.com/SHayashida/assurance-aware-recovery) |
-| **Contract-based program verification** | Dafny experiments compare caller, callee, and implementation repairs. In one finite example, strengthening a caller precondition passes locally but breaks compatibility when an existing upstream client enters the verification scope. [Dafny Repair Audit](https://github.com/SHayashida/dafny-m3-repair/blob/main/m3/README.md) |
-| **Mechanized proofs and certificates** | Lean 4 and SAT/LRAT artifacts track the scope of formal proofs, computational certificates, and checked witnesses. [Sen-Lean4](https://github.com/SHayashida/Sen-Lean4) |
+**Question.** What can an abstract strategy report certify about exploitability in the original game?
 
-## Related Work
+**Result and scope.** For an explicitly represented finite two-player zero-sum extensive-form game with perfect recall and rational data, fixing the report, local abstraction maps, and applicable continuation rules defines the compatible strategy lifts. For consistent reports under these constraints, the attainable original-game NashConv values form a sharp interval. A sequence-form linear program computes its lower endpoint in polynomial time. Upper-threshold certification and deciding point identification are coNP-complete in the stated model. Controlled Leduc poker comparisons use frozen reports and rational certificates for the opening-support checks.
 
-- **Evaluation assurance.** An AI poker study shows how the same abstract strategy report can imply different original-game exploitability values under different lifting rules. [Abstraction Contracts](https://ssrn.com/abstract=6842485)
-- **Applied AI governance.** A control matrix connects governance claims to evidence requirements, test procedures, approval, and reassessment. [AI Audit Control Matrix](https://github.com/SHayashida/AI-Audit-Control-Matrix)
-- **Research infrastructure.** A separate project develops claim-to-source bindings, provenance checks, and reviewer packets. [TruthWeave](https://github.com/SHayashida/TruthWeave)
+**Status.** Working paper v2 (December 12, 2026) and versioned reproduction materials.
+
+[SSRN record](https://doi.org/10.2139/ssrn.6842485) · [v2 artifact and reproduction](https://github.com/SHayashida/poker-abstraction-nonidentifiability/tree/v2) · [Proofs and model](https://github.com/SHayashida/poker-abstraction-nonidentifiability/blob/v2/papers/exploitability_bounds/core_results.md)
+
+## Current Research Directions
+
+- **Specification semantics and assurance.** How interpretations of natural-language requirements affect what a state-based formal model can verify.
+- **Contract-based verification and repair.** Which obligations and client guarantees survive changes to a specification or implementation.
+- **Game abstraction and agent evaluation.** What disclosures and evidence let an abstract evaluation support claims about behavior in the original environment.
+
+## Earlier Research
+
+- **SocialChoiceAtlas.** The originating case for my work on reportability, with Lean 4 proofs, SAT/LRAT certificates, and results on representation-sensitive repairs, semantic transfer, and contract-relative reporting. [Sen-Lean4](https://github.com/SHayashida/Sen-Lean4)
+- **Dafny Repair Audit.** Controlled caller, callee, and implementation repairs illustrate how verification outcomes depend on the declared client scope. [Finite audit](https://github.com/SHayashida/dafny-m3-repair/blob/main/m3/README.md)
 
 <details>
-<summary>Research origins and earlier papers (M1–M3)</summary>
+<summary>Earlier papers and evidence (M1–M3)</summary>
 
-Sen24 was the originating case for my work on reportability. The sequence began with an audited finite witness, exposed how equivalent encodings can yield different repairs, and developed conditions for reporting repairs under explicit contracts. The featured manuscript brings these questions into contract-based software verification.
-
-- **M1.** Audited SAT/UNSAT frontier and checked witnesses. [Jxiv preprint](https://doi.org/10.51094/jxiv.3383)
-- **M1.5.** Non-canonicity of repair explanations under clause-equivalent encodings. [SSRN preprint](https://doi.org/10.2139/ssrn.6842738)
-- **M2.** Kernel-checked semantic transfer and the limits of transferring base-case artifacts. [SSRN preprint](https://ssrn.com/abstract=6869000)
-- **M2.1.** Dimension-sensitive boundaries of the non-canonicity result. [Research note](https://github.com/SHayashida/Sen-Lean4/blob/main/docs/m2_1_status_summary.md)
-- **M3.** Contract-relative reporting of repair explanations. [SSRN preprint](https://ssrn.com/abstract=7019100)
+- M1 · Audited finite frontier. [Jxiv](https://doi.org/10.51094/jxiv.3383)
+- M1.5 · Non-canonicity under clause-equivalent encodings. [SSRN](https://doi.org/10.2139/ssrn.6842738)
+- M2 · Kernel-checked semantic obstruction bridge. [SSRN](https://ssrn.com/abstract=6869000)
+- M2.1 · Dimension-sensitive boundary evidence. [Research note](https://github.com/SHayashida/Sen-Lean4/blob/main/docs/m2_1_status_summary.md)
+- M3 · Contract-relative reporting of repairs. [SSRN](https://ssrn.com/abstract=7019100)
 
 </details>
 
+## Applied Work
+
+**AI Audit Control Matrix.** An applied governance architecture linking claims to evidence requirements, test procedures, approval conditions, reassessment, and explicit assurance limits for environments with limited observability. [Control matrix and worked example](https://github.com/SHayashida/AI-Audit-Control-Matrix)
+
+## Methods
+
+Formal verification, model checking, theorem proving, SAT/SMT solving, game-theoretic analysis, controlled computational experiments, and reproducible artifact validation. My public artifacts use Lean 4, Dafny, Kani, and Python. I use AI-assisted development in implementation and documentation and link research claims to proofs, experimental outputs, or executable checks.
+
 ## Collaboration
 
-I welcome research collaborations on verification-guided repair, evaluation evidence, and technical accountability for AI systems. I use AI-assisted development for implementation and documentation, and substantiate research claims with proofs, measured results, and reproducible checks.
+I welcome collaborations on specification semantics, verification-guided repair, and evidence requirements for evaluating agents under abstraction.
 
-[ORCID](https://orcid.org/0000-0002-5019-3758) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132) · [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22)
+[ORCID](https://orcid.org/0000-0002-5019-3758) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132) · [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch)
