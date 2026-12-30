@@ -1,34 +1,64 @@
 # Shunya Hayashida
 
 <p align="center">
-  <img src="assets/header.svg" width="760" alt="Shunya Hayashida, Independent Researcher. Formal Methods for System Assurance." />
+  <img src="assets/header.svg" width="760" alt="Shunya Hayashida, Independent Researcher | Formal Methods &amp; AI Assurance" />
 </p>
 
-## Research
+**I study what verification and evaluation evidence can legitimately establish about software and AI systems.**
 
-**I study the guarantees that verification and evaluation evidence can support when specifications, representations, or abstraction assumptions change.**
+I combine formal methods and empirical evaluation to investigate how assurance claims depend on specifications, representations, evaluation procedures, and deployment conditions. My goal is to help teams decide when they can rely on an AI system, for which tasks, and on what evidence.
 
-My field is **formal methods**, with system and AI assurance as the research objective. I use mathematical proofs, model checking, and controlled computational experiments to determine when a result supports a claim about the original specification, system, or agent. Making those conditions explicit supports technical accountability.
+Alongside my independent research, I lead corporate operations at a Japanese technology company. My responsibilities span information security, internal controls, finance, legal operations, and enterprise AI adoption.
 
-## Selected Research
+**独立研究者｜形式手法とAIアシュアランス**
 
-### Assurance-Aware Recovery of Contract-Based Programs
+仕様や抽象化の前提が変わると、検証や評価の結果から何を保証できるのでしょうか。契約修復やゲームにおける戦略評価を題材に、数学的証明・モデル検査・計算実験を通じて研究しています。日本のテクノロジー企業ではコーポレート部門を統括し、社内のAI導入にも携わっています。
+
+## Applied Work / 実務への応用
+
+### [AI Audit Control Matrix](https://github.com/SHayashida/AI-Audit-Control-Matrix) · Enterprise AI assurance
+
+**Can reviewers rule out an AI assistant’s ability to take actions on a user’s behalf?** In a worked example, the specification of a hypothetical employee assistant allows drafting and read-only retrieval. The evidence pack lacks a current record of which tools the assistant can call and which systems it can reach.
+
+The review therefore leaves the action control (IGA-ACT-01) open. Before marking it inapplicable, reviewers must check the deployed configuration against the stated scope. This is one of 24 controls linking evidence and test criteria to decisions about rollout, restrictions, retesting, and recovery under limited logging.
+
+架空の社内生成AIアシスタントを例に、仕様上の想定と、証拠から確認できる範囲を区別します。外部システムへの書き込みなどに関する統制を監査対象から外せるかは、有効なツールと接続先の設定を確認するまで保留します。
+
+[Worked example](https://github.com/SHayashida/AI-Audit-Control-Matrix/tree/main/worked-example/internal-genai-assistant) · [Evidence and gaps](https://github.com/SHayashida/AI-Audit-Control-Matrix/blob/main/worked-example/internal-genai-assistant/control_to_evidence_traceability.csv) · [24 controls](https://github.com/SHayashida/AI-Audit-Control-Matrix/blob/main/artifacts/internal_genai_assistant_priority_controls.json) · [日本語版](https://github.com/SHayashida/AI-Audit-Control-Matrix/blob/main/README.ja.md)
+
+## Selected Papers / 主要論文
+
+### When Verification Passes after Relaxation: Assurance-Aware Recovery of Contract-Based Programs
+
+*Public manuscript · Formal verification and specification repair*
 
 **Question.** When verification passes after a contract is relaxed, which assurance claims survive the repair?
 
+契約を緩めて検証に通ったとき、どの保証が維持されるかを分析します。有限の修復候補に対する定理と、Kaniの検証例でその条件が崩れる事例を示します。
+
+<details>
+<summary>Technical result and scope / 技術的成果と適用範囲</summary>
+
 **Result and scope.** Theorem 4.1 characterizes when filtering a finite family of successful edits to its inclusion-minimal members preserves the minimal assurance-label frontier. A pinned upstream Kani harness gives a counterexample under the internal source-contract policy. Under the public source policy, a guard-only repair covers the tested label. The public implementation claim remains unresolved. In the DivRem control, three tested strategies retained the same acceptable repair. The study establishes a distinction between assurance outcomes and leaves practical improvements in repair selection open.
 
-**Status.** Public manuscript and companion research artifact.
+</details>
 
 [Manuscript](https://github.com/SHayashida/assurance-aware-recovery/blob/main/manuscript/paper.pdf) · [Artifact](https://github.com/SHayashida/assurance-aware-recovery) · [Offline reproduction](https://github.com/SHayashida/assurance-aware-recovery/blob/main/manuscript/REPRODUCIBILITY.md) · [Claim–evidence matrix](https://github.com/SHayashida/assurance-aware-recovery/blob/main/manuscript/CLAIM_EVIDENCE_MATRIX.csv)
 
 ### Abstraction Contracts and Sharp Bounds on Exploitability
 
+*Working paper v2 · December 2026 · Game abstraction and evaluation*
+
 **Question.** What can an abstract strategy report certify about exploitability in the original game?
+
+抽象化された戦略報告から、元のゲームでの戦略の悪用可能性をどこまで評価できるかを研究します。所定の条件を満たす有限二人零和ゲームで、NashConvの取り得る厳密な範囲を求めます。
+
+<details>
+<summary>Technical result and scope / 技術的成果と適用範囲</summary>
 
 **Result and scope.** For an explicitly represented finite two-player zero-sum extensive-form game with perfect recall and rational data, fixing the report, local abstraction maps, and applicable continuation rules defines the compatible strategy lifts. For consistent reports under these constraints, the attainable original-game NashConv values form a sharp interval. A sequence-form linear program computes its lower endpoint in polynomial time. Upper-threshold certification and deciding point identification are coNP-complete in the stated model. Controlled Leduc poker comparisons use frozen reports and rational certificates for the opening-support checks.
 
-**Status.** Working paper v2 (December 12, 2026) and versioned reproduction materials.
+</details>
 
 [SSRN record](https://doi.org/10.2139/ssrn.6842485) · [v2 artifact and reproduction](https://github.com/SHayashida/poker-abstraction-nonidentifiability/tree/v2) · [Proofs and model](https://github.com/SHayashida/poker-abstraction-nonidentifiability/blob/v2/papers/exploitability_bounds/core_results.md)
 
@@ -54,16 +84,12 @@ My field is **formal methods**, with system and AI assurance as the research obj
 
 </details>
 
-## Applied Work
-
-**AI Audit Control Matrix.** An applied governance architecture linking claims to evidence requirements, test procedures, approval conditions, reassessment, and explicit assurance limits for environments with limited observability. [Control matrix and worked example](https://github.com/SHayashida/AI-Audit-Control-Matrix)
-
 ## Methods
 
 Formal verification, model checking, theorem proving, SAT/SMT solving, game-theoretic analysis, controlled computational experiments, and reproducible artifact validation. My public artifacts use Lean 4, Dafny, Kani, and Python. I use AI-assisted development in implementation and documentation and link research claims to proofs, experimental outputs, or executable checks.
 
 ## Collaboration
 
-I welcome collaborations on specification semantics, verification-guided repair, and evidence requirements for evaluating agents under abstraction.
+I welcome collaborations on enterprise AI evaluation and deployment decisions, specification semantics, verification-guided repair, and evidence requirements for evaluating agents under abstraction.
 
 [ORCID](https://orcid.org/0000-0002-5019-3758) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132) · [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch)
