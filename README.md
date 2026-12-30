@@ -1,18 +1,30 @@
 # Shunya Hayashida
 
 <p align="center">
-  <img src="assets/header.svg" width="760" alt="Shunya Hayashida, Independent Researcher. Formal Methods for System Assurance." />
+  <img src="assets/header.svg" width="760" alt="Shunya Hayashida, Independent Researcher | Formal Methods &amp; AI Assurance" />
 </p>
 
-## Research / 研究紹介
+**I study what verification and evaluation evidence can legitimately establish about software and AI systems.**
 
-**I study the guarantees that verification and evaluation evidence can support when specifications, representations, or abstraction assumptions change.**
+I combine formal methods and empirical evaluation to investigate how assurance claims depend on specifications, representations, evaluation procedures, and deployment conditions. My goal is to help teams decide when they can rely on an AI system, for which tasks, and on what evidence.
 
-My field is **formal methods**, with system and AI assurance as the research objective. I use mathematical proofs, model checking, and controlled computational experiments to determine when a result supports a claim about the original specification, system, or agent. Making those conditions explicit supports technical accountability.
+Alongside my independent research, I lead corporate operations at a Japanese technology company. My responsibilities span information security, internal controls, finance, legal operations, and enterprise AI adoption.
 
-**独立研究者｜システム保証のための形式手法**
+**独立研究者｜形式手法とAIアシュアランス**
 
-仕様や抽象化の前提が変わると、検証や評価の結果から何を保証できるのでしょうか。プログラムの契約修復やゲームにおける戦略評価を対象に、数学的証明・モデル検査・計算実験を用いて、保証が成り立つ条件と必要な証拠を研究しています。
+仕様や抽象化の前提が変わると、検証や評価の結果から何を保証できるのでしょうか。契約修復やゲームにおける戦略評価を題材に、数学的証明・モデル検査・計算実験を通じて研究しています。日本のテクノロジー企業ではコーポレート部門を統括し、社内のAI導入にも携わっています。
+
+## Applied Work / 実務への応用
+
+### [AI Audit Control Matrix](https://github.com/SHayashida/AI-Audit-Control-Matrix) · Enterprise AI assurance
+
+**Can reviewers rule out an AI assistant’s ability to take actions on a user’s behalf?** In a worked example, the specification of a hypothetical employee assistant allows drafting and read-only retrieval. The evidence pack lacks a current record of which tools the assistant can call and which systems it can reach.
+
+The review therefore leaves the action control (IGA-ACT-01) open. Before marking it inapplicable, reviewers must check the deployed configuration against the stated scope. This is one of 24 controls linking evidence and test criteria to decisions about rollout, restrictions, retesting, and recovery under limited logging.
+
+架空の社内生成AIアシスタントを例に、仕様上の想定と、証拠から確認できる範囲を区別します。外部システムへの書き込みなどに関する統制を監査対象から外せるかは、有効なツールと接続先の設定を確認するまで保留します。
+
+[Worked example](https://github.com/SHayashida/AI-Audit-Control-Matrix/tree/main/worked-example/internal-genai-assistant) · [Evidence and gaps](https://github.com/SHayashida/AI-Audit-Control-Matrix/blob/main/worked-example/internal-genai-assistant/control_to_evidence_traceability.csv) · [24 controls](https://github.com/SHayashida/AI-Audit-Control-Matrix/blob/main/artifacts/internal_genai_assistant_priority_controls.json) · [日本語版](https://github.com/SHayashida/AI-Audit-Control-Matrix/blob/main/README.ja.md)
 
 ## Selected Papers / 主要論文
 
@@ -72,16 +84,12 @@ My field is **formal methods**, with system and AI assurance as the research obj
 
 </details>
 
-## Applied Work
-
-**AI Audit Control Matrix.** An applied governance architecture linking claims to evidence requirements, test procedures, approval conditions, reassessment, and explicit assurance limits for environments with limited observability. [Control matrix and worked example](https://github.com/SHayashida/AI-Audit-Control-Matrix)
-
 ## Methods
 
 Formal verification, model checking, theorem proving, SAT/SMT solving, game-theoretic analysis, controlled computational experiments, and reproducible artifact validation. My public artifacts use Lean 4, Dafny, Kani, and Python. I use AI-assisted development in implementation and documentation and link research claims to proofs, experimental outputs, or executable checks.
 
 ## Collaboration
 
-I welcome collaborations on specification semantics, verification-guided repair, and evidence requirements for evaluating agents under abstraction.
+I welcome collaborations on enterprise AI evaluation and deployment decisions, specification semantics, verification-guided repair, and evidence requirements for evaluating agents under abstraction.
 
 [ORCID](https://orcid.org/0000-0002-5019-3758) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9824132) · [ResearchGate](https://www.researchgate.net/profile/Shunya-Hayashida) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Hayashida%2C%20Shunya%22&l=list&p=1&s=10&sort=bestmatch)
