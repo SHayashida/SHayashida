@@ -12,7 +12,7 @@ Alongside my independent research, I lead corporate operations at a Japanese tec
 
 **独立研究者｜形式手法とAIアシュアランス**
 
-仕様や抽象化の前提が変わると、検証や評価の結果から何を保証できるのでしょうか。契約修復やゲームにおける戦略評価を題材に、数学的証明・モデル検査・計算実験を通じて研究しています。日本のテクノロジー企業ではコーポレート部門を統括し、社内のAI導入にも携わっています。
+仕様や抽象化の前提が異なれば、検証や評価の結果から導ける保証も変わります。契約修復やゲームにおける戦略評価を題材に、数学的証明・モデル検査・計算実験を用いて、何をどこまで保証できるのかを研究しています。
 
 ## Applied Work / 実務への応用
 
@@ -22,7 +22,7 @@ Alongside my independent research, I lead corporate operations at a Japanese tec
 
 The review therefore leaves the action control (IGA-ACT-01) open. Before marking it inapplicable, reviewers must check the deployed configuration against the stated scope. This is one of 24 controls linking evidence and test criteria to decisions about rollout, restrictions, retesting, and recovery under limited logging.
 
-架空の社内生成AIアシスタントを例に、仕様上の想定と、証拠から確認できる範囲を区別します。外部システムへの書き込みなどに関する統制を監査対象から外せるかは、有効なツールと接続先の設定を確認するまで保留します。
+架空の社内生成AIアシスタントを例に、仕様上の想定と証拠から確認できる範囲を区別しています。外部システムへの書き込みなどに関する統制を適用対象外と判断できるかは、実際に有効なツールと接続先の設定を確認するまで結論を保留します。
 
 [Worked example](https://github.com/SHayashida/AI-Audit-Control-Matrix/tree/main/worked-example/internal-genai-assistant) · [Evidence and gaps](https://github.com/SHayashida/AI-Audit-Control-Matrix/blob/main/worked-example/internal-genai-assistant/control_to_evidence_traceability.csv) · [24 controls](https://github.com/SHayashida/AI-Audit-Control-Matrix/blob/main/artifacts/internal_genai_assistant_priority_controls.json) · [日本語版](https://github.com/SHayashida/AI-Audit-Control-Matrix/blob/main/README.ja.md)
 
@@ -34,7 +34,7 @@ The review therefore leaves the action control (IGA-ACT-01) open. Before marking
 
 **Question.** When verification passes after a contract is relaxed, which assurance claims survive the repair?
 
-契約を緩めて検証に通ったとき、どの保証が維持されるかを分析します。有限の修復候補に対する定理と、Kaniの検証例でその条件が崩れる事例を示します。
+契約を緩和して検証が成功した場合に、どの保証が維持されるのかを分析します。有限個の修復候補について、包含極小な修正に絞っても最小保証ラベルの境界が保たれる条件を定理として示し、Kaniを用いた検証例では、その条件が成立しない反例を確認します。
 
 <details>
 <summary>Technical result and scope / 技術的成果と適用範囲</summary>
@@ -51,7 +51,7 @@ The review therefore leaves the action control (IGA-ACT-01) open. Before marking
 
 **Question.** What can an abstract strategy report certify about exploitability in the original game?
 
-抽象化された戦略報告から、元のゲームでの戦略の悪用可能性をどこまで評価できるかを研究します。所定の条件を満たす有限二人零和ゲームで、NashConvの取り得る厳密な範囲を求めます。
+抽象化された戦略の報告から、元のゲームにおけるエクスプロイタビリティをどこまで評価できるのかを研究します。完全記憶を持つ有限二人零和展開型ゲームを対象に、NashConvが取り得る値の鋭い範囲を導きます。
 
 <details>
 <summary>Technical result and scope / 技術的成果と適用範囲</summary>
